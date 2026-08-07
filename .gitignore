@@ -1,0 +1,14 @@
+data/
+runs/
+logs/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+.DS_Store
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+.github/workflows/
